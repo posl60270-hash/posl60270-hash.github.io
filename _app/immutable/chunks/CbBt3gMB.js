@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="06788ab5-8645-5770-9b8b-faa761282ca0")}catch(e){}}();
+import"./DzevU_aK.js";import{bt as e}from"./CGeows6k.js";import{h as t}from"./DCK-ibk2.js";var n=3,r=class{core;#e=new e;#t=new Set;#n=new Map;constructor(e){this.core=e}forget=e=>{this.#t.delete(e),this.#e.delete(e)};name(e){return this.#t.has(e)||(this.#t.add(e),this.core.userProfile(e).then(t=>{t.display_name&&this.#e.set(e,t.display_name)},t=>{console.debug(`[sable inbox] display name unavailable`,t);let r=(this.#n.get(e)??0)+1;this.#n.set(e,r),r<n&&this.#t.delete(e)})),this.#e.get(e)??t(e)}};export{r as t};
+//# debugId=06788ab5-8645-5770-9b8b-faa761282ca0

@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="2cd9892d-5f9e-5354-9629-a4c5b856d184")}catch(e){}}();
+import{r as e}from"./BLXQ4ufn.js";import{G as t,W as n,t as r}from"./DKBmJ7ot.js";import{a as i}from"./73AzktCR.js";var a=(0,e(t(),1).default)(`music-metadata:parser:ID3`),o=class extends r{async parse(){try{await this.parseAudioData(),this.options.skipPostHeaders&&this.metadata.hasAny()||await new i(this.metadata,this.tokenizer,this.options).parse(),this.finalize()}catch(e){if(e instanceof n)a(`End-of-stream`);else throw e}}finalize(){}};export{o as t};
+//# debugId=2cd9892d-5f9e-5354-9629-a4c5b856d184

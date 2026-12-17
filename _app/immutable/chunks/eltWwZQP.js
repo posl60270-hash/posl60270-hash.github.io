@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="212e2988-22bb-5ef3-9c15-a116a45121ac")}catch(e){}}();
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["/_app/immutable/chunks/QSFMJRrn.js","/_app/immutable/chunks/DUTjbZNf.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./DUTjbZNf.js";var t={jsx:`tsx`,markup:`html`},n=null;async function r(){return n??=e(()=>import(`./QSFMJRrn.js`),__vite__mapDeps([0,1]),import.meta.url).catch(e=>(console.debug(`[sable code] highlighter unavailable`,e),null)),n}async function i(e,n){let i=await r();if(!i)return null;try{let r=n===null?i.detectLanguage(e):t[n.toLowerCase()]??n;if(!r)return null;let a=i.normalizeLanguage(r);if(!await i.isLanguageAvailable(a))return null;let o=await i.highlight(a,e);return o.includes(`<`)?o:null}catch(e){return console.debug(`[sable code] highlight failed`,n,e),null}}export{i as highlightCode};
+//# debugId=212e2988-22bb-5ef3-9c15-a116a45121ac

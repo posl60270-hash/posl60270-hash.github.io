@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="8507ec52-4bba-5071-8c9f-a9ebfa437322")}catch(e){}}();
+import"./BAWK6pTO.js";import{Lt as e,Rt as t,dt as n,t as r}from"./DzevU_aK.js";import{T as i}from"./CFYyqEFJ.js";function a(a,o){t(o,!0);let s=new Map,c=Promise.resolve(),l=!1;r(()=>{l=!0}),n(()=>{let e=new Set;for(let t of o.participants)for(let n of[!1,!0]){let r=n?t.screenShareAudio:t.microphone;if(!r)continue;let a=JSON.stringify([t.identity,n,r.id]);e.add(a);let u=o.deafened?0:o.volumeOf(t.identity,n);if(s.get(a)===u)continue;s.set(a,u);let d=o.setVolume;c=c.then(()=>l?void 0:d(t.identity,u,n)).catch(e=>{s.get(a)===u&&s.delete(a),i(e)})}for(let t of s.keys())e.has(t)||s.delete(t)}),e()}export{a as default};
+//# debugId=8507ec52-4bba-5071-8c9f-a9ebfa437322

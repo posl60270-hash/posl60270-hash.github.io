@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="390d86f9-224b-526d-b800-f684b78b4a33")}catch(e){}}();
+AudioWorkletNode;var e=async(e,t)=>await(await fetch(e,t)).arrayBuffer();AudioWorkletNode;var t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11])),n=async({url:n,simdUrl:r},i)=>await e(await t()?r:n,i),r=`@sapphi-red/web-noise-suppressor/rnnoise`,i=class extends AudioWorkletNode{constructor(e,{maxChannels:t,wasmBinary:n}){super(e,r,{processorOptions:{maxChannels:t,wasmBinary:n}})}destroy(){this.port.postMessage(`destroy`)}};AudioWorkletNode;export{i as RnnoiseWorkletNode,n as loadRnnoise};
+//# debugId=390d86f9-224b-526d-b800-f684b78b4a33

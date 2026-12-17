@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="bdbd49f0-58d8-5d92-ac1d-ce8f5d410d34")}catch(e){}}();
+import"./BAWK6pTO.js";import{B as e,D as t,F as n,K as r,W as i,Wt as a,ht as o,i as s,m as c,qt as l,r as u,ut as d,vt as f,yt as p}from"./DzevU_aK.js";var m=new Set([`$$slots`,`$$events`,`$$legacy`,`variant`,`title`,`class`,`children`]),h=r(`<strong> </strong>`),g=r(`<div><!> <!></div>`);function _(r,_){let v=u(_,`variant`,3,`info`),y=u(_,`class`,3,``),b=s(_,m);var x=g();c(x,()=>({...b,class:[`alert`,`alert-${v()}`,y()]}));var S=o(x),C=t=>{var n=h(),r=f(n,!0);d(()=>e(r,_.title)),i(t,n)};n(S,e=>{_.title&&e(C)});var w=p(S,2);t(w,()=>_.children??l),a(x),i(r,x)}export{_ as t};
+//# debugId=bdbd49f0-58d8-5d92-ac1d-ce8f5d410d34

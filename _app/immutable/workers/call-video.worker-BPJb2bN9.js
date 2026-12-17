@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="521efb9b-a589-53cc-8bb0-d665f0bb7f48")}catch(e){}}();
+(function(){let e=[5,7,8];function t(t){let n=[];for(let r=0;r+3<t.length;r++){if(t[r]!==0||t[r+1]!==0||t[r+2]!==1)continue;let i=r>0&&t[r-1]===0?r-1:r;if((t[r+3]&31)!==e[n.length]||n.length===0&&i!==0)return null;n.push(i),r+=2}if(n.length!==e.length)return null;let r=n[1],i=new Uint8Array(t.length);return i.set(t.subarray(r)),i.set(t.subarray(0,r),t.length-r),i}function n(){return new TransformStream({transform(e,n){if(e.type===`key`){let n=t(new Uint8Array(e.data));n&&(e.data=n.buffer)}n.enqueue(e)}})}self.onrtctransform=({transformer:e})=>{let t=e.writable;e.readable.pipeThrough(n()).pipeTo(t)}})();
+//# debugId=521efb9b-a589-53cc-8bb0-d665f0bb7f48

@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="eb02aa8b-3c87-58e6-a54a-305c144b7bd3")}catch(e){}}();
+import"../chunks/BAWK6pTO.js";import{Lt as e,Rt as t,jt as n,nt as r}from"../chunks/DzevU_aK.js";import{t as i}from"../chunks/CTnU0dOJ.js";import{n as a}from"../chunks/DGboOs3-.js";import{t as o}from"../chunks/D-GOIhBW.js";function s(s,c){t(c,!0);{let e=n(()=>a.t(`room.createSpaceTitle`)),t=n(()=>a.t(`room.createSpaceDescription`));o(s,{get title(){return r(e)},get description(){return r(t)},children:(e,t)=>{i(e,{mode:`space`})},$$slots:{default:!0}})}e()}export{s as component};
+//# debugId=eb02aa8b-3c87-58e6-a54a-305c144b7bd3

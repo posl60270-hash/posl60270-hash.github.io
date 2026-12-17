@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="d1137ba9-e1ab-5d0d-ba40-b685a44bd2da")}catch(e){}}();
+function e(e,t,n={}){return{id:e,row:`message`,forwardable:!0,redactable:!0,visibility:`always`,event_id:null,transaction_id:null,send_state:null,sender:null,sender_name:null,sender_avatar:null,timestamp:0,content:{kind:`message`,body:t,html:t,msgtype:`text`,edited:!1,jumbo:null},in_reply_to:null,thread_root:null,thread_summary:null,reactions:[],is_own:!1,read_by:[],read_timestamps:{},per_message_profile:null,bundled_link_previews:[],link_previews_removed:null,shared_by:null,redacted_on_ban:null,mention:`none`,forwarded:null,forum_title:null,shield:null,...n}}export{e as t};
+//# debugId=d1137ba9-e1ab-5d0d-ba40-b685a44bd2da

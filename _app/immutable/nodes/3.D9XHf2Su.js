@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="9846dbc5-d175-5f31-ba5d-1630e2f77e40")}catch(e){}}();
+import"../chunks/BAWK6pTO.js";import{D as e,F as t,G as n,Lt as r,Rt as i,W as a,dt as o,gt as s}from"../chunks/DzevU_aK.js";import{n as c}from"../chunks/DVJgYHTV.js";import{r as l}from"../chunks/CpGpVyUM.js";import"../chunks/D5H8TNC8.js";import{u}from"../chunks/CGeows6k.js";function d(d,f){i(f,!0),o(()=>{u.showHome||l(c(`/(app)/rooms`),{replace:!0})});var p=n(),m=s(p),h=t=>{var r=n(),i=s(r);e(i,()=>f.children),a(t,r)};t(m,e=>{u.showHome&&e(h)}),a(d,p),r()}export{d as component};
+//# debugId=9846dbc5-d175-5f31-ba5d-1630e2f77e40

@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="268d37c3-b829-54fc-82fb-a3baeab265e8")}catch(e){}}();
+import{St as e,nt as t,wt as n}from"./DzevU_aK.js";import{n as r}from"./DGboOs3-.js";import{n as i}from"./QUhx7TU-.js";import{t as a}from"./BdXjCtPM.js";var o=2e3,s=class{#e=n(null);get value(){return t(this.#e)}set value(t){e(this.#e,t,!0)}#t;async copy(e,t,{toastOnError:n=!0}={}){try{await i(e)}catch(e){return console.debug(`[sable] clipboard unavailable`,e),n&&a.error(r.t(`errors.actionFailed`)),!1}return this.value=t??!0,clearTimeout(this.#t),this.#t=setTimeout(()=>{this.value=null},o),!0}};export{s as t};
+//# debugId=268d37c3-b829-54fc-82fb-a3baeab265e8

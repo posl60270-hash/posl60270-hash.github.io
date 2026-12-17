@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="8d3f6080-c351-597a-ad13-ccff1da693d9")}catch(e){}}();
+var e=class{constructor(e){this.status=e.status,this.body=e}toString(){return JSON.stringify(this.body)}},t=class extends e{},n=class{constructor(e,t){try{new Headers({location:t})}catch{throw Error(`Invalid redirect location ${JSON.stringify(t)}: this string contains characters that cannot be used in HTTP headers`)}this.status=e,this.location=t}},r=class extends Error{constructor(e,t,n){super(n),this.status=e,this.text=t}};export{r as i,e as n,n as r,t};
+//# debugId=8d3f6080-c351-597a-ad13-ccff1da693d9

@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="c5955853-673a-50f6-9aee-33ef8f75a8ac")}catch(e){}}();
+import{a as e,b as t,pt as n,t as r,xt as i}from"./TcLan38R.js";import{J as a}from"./DSz85j4b.js";var o=100;function s(s,c){let l=r(),u=e();if(!l)return;let{beforeBreadcrumb:d=null,maxBreadcrumbs:f=o}=l.getOptions();if(f<=0)return;let p={timestamp:t(),...s},m=d?a(i?"The `beforeBreadcrumb` callback threw an error, dropping the breadcrumb:":``,()=>n(()=>d(p,c)),()=>null):p;m!==null&&(l.emit&&l.emit(`beforeAddBreadcrumb`,m,c),u.addBreadcrumb(m,f))}export{s as t};
+//# debugId=c5955853-673a-50f6-9aee-33ef8f75a8ac

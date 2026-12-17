@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="898d27af-8634-5b83-9606-598955f8f01b")}catch(e){}}();
+import"../chunks/BAWK6pTO.js";import{n as e}from"../chunks/BihR9uvU.js";import{D as t,G as n,Lt as r,Rt as i,W as a,gt as o,jt as s,nt as c}from"../chunks/DzevU_aK.js";import"../chunks/VXYMxacS.js";import{t as l}from"../chunks/Cb0HVMue.js";function u(u,d){i(d,!0);{let r=s(()=>e.params.section??null);l(u,{get section(){return c(r)},children:(e,r)=>{var i=n(),s=o(i);t(s,()=>d.children),a(e,i)},$$slots:{default:!0}})}r()}export{u as component};
+//# debugId=898d27af-8634-5b83-9606-598955f8f01b

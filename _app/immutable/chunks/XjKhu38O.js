@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="fa394d0f-5fd4-564e-b33a-64c92ff7dd22")}catch(e){}}();
+import{a as e,l as t}from"./D61QEe2k.js";var n=class n extends e{constructor(e){super(e)}static async new(e,r,i){return t(`plugin:image|new`,{rgba:e,width:r,height:i}).then(e=>new n(e))}static async fromBytes(e){return t(`plugin:image|from_bytes`,{bytes:e}).then(e=>new n(e))}static async fromPath(e){return t(`plugin:image|from_path`,{path:e}).then(e=>new n(e))}async rgba(){return t(`plugin:image|rgba`,{rid:this.rid}).then(e=>new Uint8Array(e))}async size(){return t(`plugin:image|size`,{rid:this.rid})}};export{n as t};
+//# debugId=fa394d0f-5fd4-564e-b33a-64c92ff7dd22

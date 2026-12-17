@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="53c610a2-292c-5c3b-946f-13678176a8eb")}catch(e){}}();
+import{i as e,t}from"./C5veM1jz.js";import{a as n}from"./DGboOs3-.js";function r(e){return e===null?n(`join.banned`):n(`join.bannedReason`,{reason:e})}function i(t){return e(t,`banned`)}function a(e){if(e instanceof t)switch(e.detail.code){case`denied`:return n(`room.joinDenied`);case`banned`:return r(e.detail.reason);case`unknown_room`:return n(`room.joinUnknownRoom`);case`rate_limited`:return n(`room.joinRateLimited`);case`unavailable`:return n(`common.homeserverUnavailable`)}return n(`common.roomJoinFailed`)}export{i as n,a as r,r as t};
+//# debugId=53c610a2-292c-5c3b-946f-13678176a8eb

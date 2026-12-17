@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="88810d7b-787f-5cdb-a5dc-84f7bafc5314")}catch(e){}}();
+import{n as e,t}from"./-leoZzcF.js";import{W as n,u as r}from"./DKBmJ7ot.js";import{n as i}from"./6pH5RYAp.js";import{r as a}from"./73AzktCR.js";import{t as o}from"./Md8rCkCe.js";async function s(s,c,l,u){if(r(u,l),u<o.len||c.fileInfo.size!==void 0&&u>c.fileInfo.size-c.position)throw new n;let d=t(c,u);try{await a(s,d,l),await d.consumeRemainder()}catch(t){throw t instanceof e?new i(`Embedded ID3v2 read exceeds chunk boundary: ${t.message}`):t}finally{await d.close()}}export{s as t};
+//# debugId=88810d7b-787f-5cdb-a5dc-84f7bafc5314
